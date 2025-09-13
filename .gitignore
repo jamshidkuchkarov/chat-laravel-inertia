@@ -1,0 +1,26 @@
+# Ignore Laravel-specific files inside src/
+src/vendor/
+src/node_modules/
+src/storage/
+src/bootstrap/cache/
+src/.env
+src/.env.*
+src/.phpunit.result.cache
+
+# Ignore Laravel logs
+src/storage/logs/*.log
+src/storage/framework/*
+!src/storage/framework/.gitignore
+
+# Ignore npm/lock files (optional)
+src/package-lock.json
+src/yarn.lock
+
+# Ignore IDE/OS clutter
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Ignore Docker data
+pgdata/
